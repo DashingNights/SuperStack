@@ -6,5 +6,6 @@
     "name": "DashingNights",
     "url": "https://github.com/DashingNights"
   },
-  "hooks": "./hooks/session-start.json"
+  "hooks": "./hooks/session-start.json",
+  "license": "MIT"
 }
