@@ -1,0 +1,10 @@
+{
+  "name": "sstack",
+  "version": "0.1.0",
+  "description": "Skill and workflow stack for AI agents. Ships human-writing, a bottom-up formal writing guide for chat, reports, academic text, slides, and UI text.",
+  "author": {
+    "name": "DashingNights",
+    "url": "https://github.com/DashingNights"
+  },
+  "hooks": "./hooks/session-start.json"
+}

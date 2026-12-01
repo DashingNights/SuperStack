@@ -1,0 +1,28 @@
+{
+  "name": "sstack",
+  "version": "0.1.0",
+  "description": "Skill and workflow stack for AI agents. Ships human-writing, a bottom-up formal writing guide for chat, reports, academic text, slides, and UI text.",
+  "author": {
+    "name": "DashingNights",
+    "url": "https://github.com/DashingNights"
+  },
+  "homepage": "https://github.com/DashingNights/SuperStack",
+  "repository": "https://github.com/DashingNights/SuperStack",
+  "keywords": ["writing", "style", "prose", "presentation"],
+  "skills": "./skills/",
+  "hooks": "./hooks/session-start.json",
+  "interface": {
+    "displayName": "SStack",
+    "shortDescription": "Bottom-up formal writing guide",
+    "longDescription": "Makes the agent write prose from the concrete case up to the claim, in a formal register, with diagrams and tables where the content has a shape.",
+    "developerName": "DashingNights",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Lifecycle hooks"],
+    "websiteURL": "https://github.com/DashingNights/SuperStack",
+    "defaultPrompt": [
+      "Use the human-writing guide for this reply.",
+      "Rewrite this text under the human-writing guide.",
+      "Build these slides in presentation mode."
+    ]
+  }
+}

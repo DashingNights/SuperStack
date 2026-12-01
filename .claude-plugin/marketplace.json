@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sstack",
+  "description": "Skill and workflow stack for AI agents, with a focus on writing style.",
+  "owner": {
+    "name": "DashingNights",
+    "url": "https://github.com/DashingNights"
+  },
+  "plugins": [
+    {
+      "name": "sstack",
+      "description": "Bottom-up formal writing guide, loaded as a skill and by a session hook.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

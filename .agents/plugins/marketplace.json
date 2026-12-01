@@ -1,0 +1,21 @@
+{
+  "name": "sstack",
+  "interface": {
+    "displayName": "SStack"
+  },
+  "plugins": [
+    {
+      "name": "sstack",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DashingNights/SuperStack.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
